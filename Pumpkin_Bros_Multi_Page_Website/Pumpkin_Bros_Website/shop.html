@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pumpkin Bros — PB Shop</title>
+<meta name="description" content="Pumpkin Bros — a pumpkin-themed Lichess team website.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Grenze+Gotisch:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header>
+<h1>PUMPKIN<span>BROOOOOOOOOOSSSSSSSSSSSSSSSSSSSSSSS</span></h1>
+<p class="motto">Every Season Is Pumpkin Season</p><br>
+<button class="pk" id="king" aria-label="Poke the giant pumpkin"></button>
+<p id="say" aria-live="polite">Poke the royal pumpkin!</p>
+<a class="btn" target="_blank" rel="noopener" href="https://lichess.org/team/pumpkin-broooooooooosssssssssssssssssssssss">Join the team on Lichess</a>
+<nav aria-label="Main navigation"><a class="btn" data-page-link href="index.html">Home</a><a class="btn" data-page-link href="scores.html">PB Scores</a><a class="btn" data-page-link href="mystery.html">Murder Mystery</a><a class="btn" data-page-link href="shop.html">PB Shop</a><a class="btn" data-page-link href="allies.html">Allies</a><a class="btn" data-page-link href="fun.html">Fun & Secrets</a></nav><div class="wall"></div>
+</header>
+<main><section id="shop"><h2>PB Shop</h2><ol><li><span><b>Message all members</b><br/>Send an announcement to every Pumpkin Bro.</span><b>100 PB</b><button class="btn shop-request" data-shop-cost="100 PB" data-shop-item="Message all members" type="button">Request</button></li><li><span><b>Leader role</b><br/>Be a team leader for a month.</span><b>500 PB a month</b><button class="btn shop-request" data-shop-cost="500 PB a month" data-shop-item="Leader role" type="button">Request</button></li><li><span><b>DryMajorGem challenge</b><br/>Challenge DryMajorGem to make a YouTube video.</span><b>40 PB</b><button class="btn shop-request" data-shop-cost="40 PB" data-shop-item="DryMajorGem challenge" type="button">Request</button></li><li><span><b>x2 PB Score boost</b><br/>Double all PB Score earned for 3 days.</span><b>40 PB</b><button class="btn shop-request" data-shop-cost="40 PB" data-shop-item="x2 PB Score boost" type="button">Request</button></li><li><span><b>Custom logo (team page)</b><br/>Deeply describe your team’s dream logo.</span><b>450 PB</b><button class="btn shop-request" data-shop-cost="450 PB" data-shop-item="Custom logo (team page)" type="button">Request</button></li><li><span><b>Custom logo (profile)</b><br/>Deeply describe your dream logo.</span><b>350 PB</b><button class="btn shop-request" data-shop-cost="350 PB" data-shop-item="Custom logo (profile)" type="button">Request</button></li></ol><p>Other ideas? Message <a href="https://lichess.org/@/Drymajorgem" rel="noopener" target="_blank">@Drymajorgem</a>, who logs every purchase and PB Score in the forums and a notepad.</p></section><section id="shopRequestPanel"><h2>Prepare a shop request</h2>
+<p>Choose Request beside an item, add your Lichess username, then copy the message and send it to DryMajorGem.</p>
+<p><label for="shopUsername">Your Lichess username (optional)</label><br/><input id="shopUsername" maxlength="40" placeholder="Your username" type="text"/></p>
+<textarea aria-label="Shop request message" id="shopRequestMessage" placeholder="Your request message will appear here."></textarea>
+<p><button class="btn" id="copyShopRequest" type="button">Copy request</button> <a class="btn" href="https://lichess.org/@/Drymajorgem" rel="noopener" target="_blank">Open @Drymajorgem</a></p>
+<p aria-live="polite" id="shopStatus">No request prepared yet.</p>
+<p class="small-note">This website prepares a message only. It cannot deduct PB Score, approve purchases, send team announcements, or assign roles without a team-admin backend.</p>
+</section></main>
+<footer><i class="pk"></i> <i class="pk"></i> <i class="pk"></i> <i class="pk"></i> <i class="pk"></i><p>✋<i class="pk"></i>🤚🔫🐴 See you on the chessboard!</p></footer>
+<script src="site.js" defer></script>
+</body></html>
